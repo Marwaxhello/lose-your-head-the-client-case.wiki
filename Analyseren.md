@@ -13,7 +13,7 @@ Bekijk hele [debriefing](https://docs.google.com/document/d/1f4H-4UdCZVoRIzf4U8h
 
 ### Goedkeuring op de debriefing van de opdrachtgever:
 
-Daarna kreeg ik feedback via Teams. De feedback was het woord opdrahten met werkvormen vervangen. Dit heb ik verwerkt. En vervolgens vond ze het prima!
+Daarna kreeg ik feedback via Teams. De feedback was het woord opdrachten met werkvormen vervangen. Dit heb ik verwerkt. En vervolgens vond ze het prima!
 
 <img width="662" alt="Screenshot 2023-10-16 at 12 08 22" src="https://github.com/Marwaxhello/lose-your-head-the-client-case/assets/112861555/e15183bf-55ea-4139-b805-19e05f5065cd">
 
