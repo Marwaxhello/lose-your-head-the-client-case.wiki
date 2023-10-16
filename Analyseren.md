@@ -5,8 +5,8 @@ In Sprint 14 (client-case) moest ik een opdrachtgever kiezen om mee samen te wer
 ### Briefing
 <img width="300" alt="Screenshot 2023-10-16 at 12 34 50" src="https://github.com/Marwaxhello/lose-your-head-the-client-case/assets/112861555/4b0e2ec8-f1ec-4786-9b59-bc43b9cc5806">
 
-<br></br>
 
+### Debriefing
 <img src='https://github.com/kosterm14/lose-your-head-the-client-case/assets/112856683/c11cecb2-acfc-458c-9136-9bf9cc76923e' width=30%>
 
 Bekijk hele [debriefing](https://docs.google.com/document/d/1f4H-4UdCZVoRIzf4U8hg6nQ1mUeGnj0-4oRysXNsBlM/edit?usp=sharing)
