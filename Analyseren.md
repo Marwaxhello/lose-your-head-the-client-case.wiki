@@ -11,7 +11,7 @@ In Sprint 14 (client-case) moest ik een opdrachtgever kiezen om mee samen te wer
 
 Bekijk hele [debriefing](https://docs.google.com/document/d/1f4H-4UdCZVoRIzf4U8hg6nQ1mUeGnj0-4oRysXNsBlM/edit?usp=sharing)
 
-### Goedkeuring op de debriefing van de opdrachtgever:
+### Feedback en goedkeuring:
 
 Daarna kreeg ik feedback via Teams. De feedback was het woord opdrachten met werkvormen vervangen. Dit heb ik verwerkt. En vervolgens vond ze het prima!
 
