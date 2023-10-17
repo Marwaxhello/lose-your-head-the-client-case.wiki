@@ -21,3 +21,13 @@ Daarna kreeg ik feedback via Teams. De feedback was het woord opdrachten met wer
 
 <img width="662" alt="Screenshot 2023-10-16 at 12 08 22" src="https://github.com/Marwaxhello/lose-your-head-the-client-case/assets/112861555/e15183bf-55ea-4139-b805-19e05f5065cd">
 
+
+## Team canvas
+
+<img width="500" alt="Screenshot 2023-10-17 at 13 44 25" src="https://github.com/kosterm14/lose-your-head-the-client-case/assets/112861555/2c6fde30-ac57-4322-a0e9-0a2d76f04f7c">
+
+Zie [hier](https://miro.com/app/board/uXjVMhwjcbg=/?share_link_id=939409016780) onze teamcanvas. Hierin hebben wij onze sterke en zwakke punten benoemd. Ook vertellen we wat onze doelen zijn en wat onze code conventies zijn.
+
+## Projectboard
+Wij houden een [projectboard](https://github.com/users/kosterm14/projects/4/views/1) bij. Hierin zetten we alle taken die nog gedaan moeten worden. Door deze te slepen kunnen we overzichtelijk zien wat er nog moet gebeuren.
+
