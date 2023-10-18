@@ -28,6 +28,12 @@ Daarna kreeg ik feedback via Teams. De feedback was het woord opdrachten met wer
 
 Zie [hier](https://miro.com/app/board/uXjVMhwjcbg=/?share_link_id=939409016780) onze teamcanvas. Hierin hebben wij onze sterke en zwakke punten benoemd. Ook vertellen we wat onze doelen zijn en wat onze code conventies zijn.
 
+#### Samenwerken
+
+Op 4 oktober heb ik mijn prototype aan Marco laten zien en hem om feedback gevraagd. Marco vond het over het algemeen goed, maar hij merkte op dat ik enkele elementen niet had gevolgd volgens de huisstijlgids. En dit heb ik gecorrigeerd. Daarna heeft Marco mij laten zien hoe Hyraph werkt, inclusief het inloggen en andere functionaliteiten. Marco had al ervaring met Hyraph sinds vorig jaar, vanwege zijn opdrachtgever Visual Thinking. Daarna moesten wij alle code van vorig jaar in Svelte Kit implementeren. Hierbij liepen we tegen een slug-error aan die we niet konden oplossen, dus hebben we hulp gezocht bij Tolga, die meer ervaring en kennis heeft van Hyraph.
+
+<img src ="https://github.com/Marwaxhello/lose-your-head-the-client-case/assets/112861555/5e87038b-5950-4953-bbb4-5d9491b6d1e7" width= 35%>
+
 ## Projectboard
 Wij houden een [projectboard](https://github.com/users/kosterm14/projects/4/views/1) bij. Hierin zetten we alle taken die nog gedaan moeten worden. Door deze te slepen kunnen we overzichtelijk zien wat er nog moet gebeuren.
 
