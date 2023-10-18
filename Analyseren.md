@@ -30,9 +30,14 @@ Zie [hier](https://miro.com/app/board/uXjVMhwjcbg=/?share_link_id=939409016780) 
 
 #### Samenwerken
 
-Op 4 oktober heb ik mijn prototype aan Marco laten zien en hem om feedback gevraagd. Marco vond het over het algemeen goed, maar hij merkte op dat ik enkele elementen niet had gevolgd volgens de huisstijlgids. En dit heb ik gecorrigeerd. Daarna heeft Marco mij laten zien hoe Hyraph werkt, inclusief het inloggen en andere functionaliteiten. Marco had al ervaring met Hyraph sinds vorig jaar, vanwege zijn opdrachtgever Visual Thinking. Daarna moesten wij alle code van vorig jaar in Svelte Kit implementeren. Hierbij liepen we tegen een slug-error aan die we niet konden oplossen, dus hebben we hulp gezocht bij Tolga, die meer ervaring en kennis heeft van Hyraph.
+Op 4 oktober heb ik mijn prototype aan Marco laten zien en hem om feedback gevraagd. Marco vond het over het algemeen goed, maar hij merkte op dat ik enkele elementen niet had gevolgd volgens de huisstijlgids. En dit heb ik gecorrigeerd. Daarna heeft Marco mij laten zien hoe Hyraph werkt, inclusief het inloggen en andere functionaliteiten. Marco had al ervaring met Hyraph sinds vorig jaar, vanwege zijn opdrachtgever Visual Thinking. Daarna moesten wij alle code van vorig jaar in Svelte Kit implementeren. Hierbij liepen we tegen een slug-error aan die we niet konden oplossen, dus hebben we hulp gezocht bij Tolga, die meer ervaring en kennis heeft van Hyraph. 
 
 <img src ="https://github.com/Marwaxhello/lose-your-head-the-client-case/assets/112861555/5e87038b-5950-4953-bbb4-5d9491b6d1e7" width= 35%>
+
+#### Met elkaar omgaan
+
+Omdat ik met Marco heb samengewerkt, heb ik rekening gehouden met zijn zwakke punten. Dit heb ik gedaan door op verschillende manieren samen te werken. Een van zijn zwakke punten was dat hij soms laat kwam, niet veel aandacht besteedde aan design in vergelijking met technische aspecten, en soms vergat om 'mobile-first' te maken. Een van onze taken was ervoor te zorgen dat de website responsief zou zijn, en ik heb Marco die verantwoordelijkheid gegeven. Om met het probleem van laat komen om te gaan, hebben we besloten om online stand-up meetings te houden, zodat we konden bijhouden waar iedereen stond en om hulp konden vragen als iemand vastliep (ook hebben we dit online gedaan omdat Nazneen ziek was). Wat betreft design, nam ik die taak op me en vroeg ik Marco om feedback, die ik vervolgens corrigeerde.
+
 
 ## Projectboard
 Wij houden een [projectboard](https://github.com/users/kosterm14/projects/4/views/1) bij. Hierin zetten we alle taken die nog gedaan moeten worden. Door deze te slepen kunnen we overzichtelijk zien wat er nog moet gebeuren.
