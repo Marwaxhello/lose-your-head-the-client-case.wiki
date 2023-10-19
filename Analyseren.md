@@ -21,6 +21,8 @@ Daarna kreeg ik feedback via Teams. De feedback was het woord opdrachten met wer
 
 <img width="662" alt="Screenshot 2023-10-16 at 12 08 22" src="https://github.com/Marwaxhello/lose-your-head-the-client-case/assets/112861555/e15183bf-55ea-4139-b805-19e05f5065cd">
 
+***
+
 
 ## Team canvas
 
@@ -38,6 +40,8 @@ Op 4 oktober heb ik mijn prototype aan Marco laten zien en hem om feedback gevra
 #### Met elkaar omgaan
 
 Omdat ik met Marco heb samengewerkt, heb ik rekening gehouden met zijn zwakke punten. Dit heb ik gedaan door op verschillende manieren samen te werken. Een van zijn zwakke punten was dat hij soms laat kwam, niet veel aandacht besteedde aan design in vergelijking met technische aspecten, en soms vergat om 'mobile-first' te maken. Een van onze taken was ervoor te zorgen dat de website responsief zou zijn, en ik heb Marco die verantwoordelijkheid gegeven. Om met het probleem van laat komen om te gaan, hebben we besloten om online [stand-ups](https://github.com/kosterm14/lose-your-head-the-client-case/wiki/Standups) meetings te houden, zodat we konden bijhouden waar iedereen stond en om hulp konden vragen als iemand vastliep (ook hebben we dit online gedaan omdat Nazneen ziek was). Wat betreft design, nam ik die taak op me en vroeg ik Marco om feedback, die ik vervolgens corrigeerde.
+
+***
 
 
 ## Projectboard
