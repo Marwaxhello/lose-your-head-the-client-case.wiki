@@ -54,7 +54,7 @@ Onderaan links kun je mijn issue in het projectboard vinden met het label "could
 Mijn taak was om samen met Nazneen een [kennisclip-pagina](https://lose-your-head-the-client-case-4x1u.vercel.app/kennisclips) te bouwen. Nazneen had het YouTube-filmpje en de footer kunnen integreren, terwijl ik verantwoordelijk was voor het plaatsen van de YouTube-informatie op onze pagina en het uitvoeren van de rest van de styling. 
 Het is ons beiden gelukt om de kennisclip-pagina te voltooien. Wat me niet is gelukt, is om de website precies overeen te laten komen met mijn ontwerp in [Figma](https://github.com/kosterm14/lose-your-head-the-client-case/wiki/2.-Ontwerpen#figma-ontwerp---marwa). Ik heb veel tijd besteed aan het begrijpen van Hygraph en aan het maken van de zeshoekige vormen die op de pagina zouden moeten verschijnen. Uiteindelijk heb ik deze vormen verwijderd omdat ik het niet voor elkaar kreeg om ze correct te plaatsen. De rest van de styling bleef vrij eenvoudig, en dit is iets waar ik in de volgende sprint aan wil werken.
 
-Marco was verantwoordelijk voor het maken van de website responsief, hoewel dit nog niet helemaal is voltooid. Danique heeft de [filterpagina](https://lose-your-head-the-client-case-4x1u.vercel.app/tekenmethodes) gemaakt, en Tobias heeft verbeteringen aangebracht in de [tekenruimte](https://lose-your-head-the-client-case-4x1u.vercel.app/tekenruimte). 
+Marco was verantwoordelijk voor het maken van de website responsive, hoewel dit nog niet helemaal is voltooid. Danique heeft de [filterpagina](https://lose-your-head-the-client-case-4x1u.vercel.app/tekenmethodes) gemaakt, en Tobias heeft verbeteringen aangebracht in de [tekenruimte](https://lose-your-head-the-client-case-4x1u.vercel.app/tekenruimte). 
 
 #### Standups
 
