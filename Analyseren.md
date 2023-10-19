@@ -56,6 +56,8 @@ Het is ons beiden gelukt om de kennisclip-pagina te voltooien. Wat me niet is ge
 
 Marco was verantwoordelijk voor het maken van de website responsief, hoewel dit nog niet helemaal is voltooid. Danique heeft de [filterpagina](https://lose-your-head-the-client-case-4x1u.vercel.app/tekenmethodes) gemaakt, en Tobias heeft verbeteringen aangebracht in de [tekenruimte](https://lose-your-head-the-client-case-4x1u.vercel.app/tekenruimte). 
 
+#### Standups
+
 Om te weten te komen hoever iedereen was en om inzicht te krijgen in wat er allemaal gebeurd is, hebben we [2 standups](https://github.com/kosterm14/lose-your-head-the-client-case/wiki/Standups) vergaderingen gehouden. Tijdens deze vergaderingen hebben we elkaar vragen gesteld en eventuele onduidelijkheden opgehelderd.
 
 Dit hebben we gepresenteerd aan Charley en dit was onze feedback: 
