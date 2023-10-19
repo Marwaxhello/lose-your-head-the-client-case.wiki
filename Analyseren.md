@@ -33,7 +33,7 @@ Zie [hier](https://miro.com/app/board/uXjVMhwjcbg=/?share_link_id=939409016780) 
 
 Op 4 oktober heb ik mijn prototype aan Marco laten zien en hem om feedback gevraagd. Marco vond het over het algemeen goed, maar hij merkte op dat ik enkele elementen niet had gevolgd volgens de huisstijlgids. En dit heb ik gecorrigeerd. Daarna heeft Marco mij laten zien hoe Hyraph werkt, inclusief het inloggen en andere functionaliteiten. Marco had al ervaring met Hyraph sinds vorig jaar, vanwege zijn opdrachtgever Visual Thinking. Daarna moesten wij alle code van vorig jaar in Svelte Kit implementeren. Hierbij liepen we tegen een slug-error aan die we niet konden oplossen, dus hebben we hulp gezocht bij Tolga, die meer ervaring en kennis heeft van Hyraph. 
 
-<img src ="https://github.com/Marwaxhello/lose-your-head-the-client-case/assets/112861555/5e87038b-5950-4953-bbb4-5d9491b6d1e7" width= 35%>
+<img src ="https://github.com/Marwaxhello/lose-your-head-the-client-case/assets/112861555/5e87038b-5950-4953-bbb4-5d9491b6d1e7" width= 25%>
 
 #### Met elkaar omgaan
 
@@ -44,3 +44,8 @@ Omdat ik met Marco heb samengewerkt, heb ik rekening gehouden met zijn zwakke pu
 Wij houden een [projectboard](https://github.com/users/kosterm14/projects/4/views/1) bij. Hierin zetten we alle taken die nog gedaan moeten worden. Door deze te slepen kunnen we overzichtelijk zien wat er nog moet gebeuren.
 
 Sinds vorig jaar heb ik het bijzonder handig gevonden om met een projectbord te werken, ongeacht of we met 2 of 4 personen in de groep zitten. Bij het opzetten van een projectbord maken we gebruik van 'must haves', 'should haves' en 'could haves', zodat we precies weten wat er moet gebeuren en wat eventueel kan gebeuren als er nog tijd over is. Tijdens de bespreking met Charley gaf ze aan dat, naast onze reguliere opdracht, we de mogelijkheid hadden om een test te maken voor de beginpagina, als er nog tijd over was. Ik heb deze taak op me genomen en genoteerd, en later heb ik deze in het projectbord geplaatst. Helaas had ik niet genoeg tijd om dit af te ronden, dus zal ik dit meenemen naar de volgende sprint.
+
+Onderaan links kun je mijn issue in het projectboard vinden met het label "could have."
+
+<img width="500" alt="Screenshot 2023-10-19 at 09 04 35" src="https://github.com/Marwaxhello/lose-your-head-the-client-case/assets/112861555/750bd7a9-b71c-4897-8ce8-b78e3f50c381">
+
