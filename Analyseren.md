@@ -58,7 +58,7 @@ Marco was verantwoordelijk voor het maken van de website responsive, hoewel dit 
 
 #### Standups
 
-Om te weten hoever iedereen was en om inzicht te krijgen in wat er allemaal gebeurd is, hebben we [2 standups](https://github.com/kosterm14/lose-your-head-the-client-case/wiki/Standups) vergaderingen gehouden. Tijdens deze vergaderingen hebben we elkaar vragen gesteld en eventuele onduidelijkheden opgehelderd.
+Om te weten hoever iedereen was en om inzicht te krijgen in wat er allemaal gebeurd is, hebben we [twee standup](https://github.com/kosterm14/lose-your-head-the-client-case/wiki/Standups) vergaderingen gehouden. Tijdens deze vergaderingen hebben we elkaar vragen gesteld en eventuele onduidelijkheden opgehelderd.
 
 Dit hebben we gepresenteerd aan Charley en dit was onze feedback: 
 
