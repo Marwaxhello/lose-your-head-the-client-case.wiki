@@ -47,5 +47,9 @@ Sinds vorig jaar heb ik het bijzonder handig gevonden om met een projectbord te 
 
 Onderaan links kun je mijn issue in het projectboard vinden met het label "could have."
 
-<img width="500" alt="Screenshot 2023-10-19 at 09 04 35" src="https://github.com/Marwaxhello/lose-your-head-the-client-case/assets/112861555/750bd7a9-b71c-4897-8ce8-b78e3f50c381">
+<img width="500" alt="Screenshot 2023-10-19 at 09 22 05" src="https://github.com/Marwaxhello/lose-your-head-the-client-case/assets/112861555/e9617eba-cfa0-445e-ad21-03934a06d33b">
 
+#### Taken
+
+Mijn taak was om samen met Nazneen een [kennisclip-pagina](https://lose-your-head-the-client-case-4x1u.vercel.app/kennisclips) te bouwen. Nazneen had het YouTube-filmpje en de footer kunnen integreren, terwijl ik verantwoordelijk was voor het plaatsen van de YouTube-informatie op onze pagina en het uitvoeren van de rest van de styling. 
+Het is ons beiden gelukt om de kennisclip-pagina te voltooien. Wat me niet is gelukt, is om de website precies overeen te laten komen met mijn ontwerp in Figma. Ik heb veel tijd besteed aan het begrijpen van Hygraph en aan het maken van de zeshoekige vormen die op de pagina zouden moeten verschijnen. Uiteindelijk heb ik deze vormen verwijderd omdat ik het niet voor elkaar kreeg om ze correct te plaatsen. De rest van de styling bleef vrij eenvoudig, en dit is iets waar ik in de volgende sprint aan wil werken.
