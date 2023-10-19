@@ -73,7 +73,7 @@ Mijn taak was om samen met Nazneen een [kennisclip-pagina](https://lose-your-hea
 
 Wat me niet is gelukt, is om de website precies overeen te laten komen met mijn ontwerp in [Figma](https://github.com/kosterm14/lose-your-head-the-client-case/wiki/2.-Ontwerpen#figma-ontwerp---marwa). Ik heb veel tijd besteed aan het begrijpen van Hygraph en aan het maken van de zeshoekige vormen die op de pagina zouden moeten verschijnen. Uiteindelijk heb ik deze vormen verwijderd omdat ik het niet voor elkaar kreeg om ze correct te plaatsen. De rest van de styling bleef vrij eenvoudig, en dit is iets waar ik in de volgende sprint aan wil werken.
 
-Marco was verantwoordelijk voor het maken van de website responsive, hoewel dit nog niet helemaal is voltooid. Danique heeft de [filterpagina](https://lose-your-head-the-client-case-4x1u.vercel.app/tekenmethodes) gemaakt, en Tobias heeft verbeteringen aangebracht in de [tekenruimte](https://lose-your-head-the-client-case-4x1u.vercel.app/tekenruimte). 
+Marco was verantwoordelijk voor het responsive maken van de website, hoewel dit nog niet helemaal is voltooid. Danique heeft de [filterpagina](https://lose-your-head-the-client-case-4x1u.vercel.app/tekenmethodes) gemaakt en deze voltooid. Tobias heeft verbeteringen aangebracht in de [tekenruimte](https://lose-your-head-the-client-case-4x1u.vercel.app/tekenruimte), die ook voltooid was.
 
 #### Standups
 
