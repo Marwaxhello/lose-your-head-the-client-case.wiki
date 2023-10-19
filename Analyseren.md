@@ -51,15 +51,21 @@ Onderaan links kun je mijn issue in het projectboard vinden met het label "could
 
 #### Taken
 
-Mijn taak was om samen met Nazneen een [kennisclip-pagina](https://lose-your-head-the-client-case-4x1u.vercel.app/kennisclips) te bouwen. Nazneen had het YouTube-filmpje en de footer kunnen integreren, terwijl ik verantwoordelijk was voor het plaatsen van de YouTube-informatie op onze pagina en het uitvoeren van de rest van de styling. Het is ons beiden gelukt om de kennisclip-pagina te voltooien. Dit heb ik verwezen door mijn projet opdrachten in issues te converten en sluiten als ze klaar zijn.
+Mijn taak was om samen met Nazneen een [kennisclip-pagina](https://lose-your-head-the-client-case-4x1u.vercel.app/kennisclips) te bouwen. Nazneen had het YouTube-filmpje en de footer kunnen integreren, terwijl ik verantwoordelijk was voor het plaatsen van de YouTube-informatie op onze pagina en het uitvoeren van de rest van de styling. Het is ons beiden gelukt om de kennisclip-pagina te voltooien. Dit heb ik verwezen door mijn project opdrachten in issues te converten en sluiten als ze klaar zijn.
 
-Helemaal onderaan kun je mijn afgesloten issue vinden.
+##### Helemaal onderaan kun je mijn afgesloten issue vinden.
  
 <img width="500" alt="Screenshot 2023-10-19 at 09 45 31" src="https://github.com/Marwaxhello/lose-your-head-the-client-case/assets/112861555/9cc92845-069d-4463-a36f-da01cca8c07c">
 
-Aangemaakte issue voor de volgende sprint
+##### Aangemaakte issue voor de volgende sprint
 
 <img width="500" alt="Screenshot 2023-10-19 at 10 07 01" src="https://github.com/Marwaxhello/lose-your-head-the-client-case/assets/112861555/23cb7812-1691-4f6c-a146-613a9d9e8c43">
+
+<br> 
+
+<img width="500" alt="Screenshot 2023-10-19 at 10 09 35" src="https://github.com/Marwaxhello/lose-your-head-the-client-case/assets/112861555/501e3c2a-bd9f-4cbe-8ebd-1fc5947d3d74">
+
+<br></br> 
 
 Wat me niet is gelukt, is om de website precies overeen te laten komen met mijn ontwerp in [Figma](https://github.com/kosterm14/lose-your-head-the-client-case/wiki/2.-Ontwerpen#figma-ontwerp---marwa). Ik heb veel tijd besteed aan het begrijpen van Hygraph en aan het maken van de zeshoekige vormen die op de pagina zouden moeten verschijnen. Uiteindelijk heb ik deze vormen verwijderd omdat ik het niet voor elkaar kreeg om ze correct te plaatsen. De rest van de styling bleef vrij eenvoudig, en dit is iets waar ik in de volgende sprint aan wil werken.
 
