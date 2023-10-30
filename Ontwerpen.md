@@ -6,7 +6,7 @@ Ik heb een datamodel gemaakt op basis van elke categorie die in Hygraph staat. D
 
 De datamodelschets was echt handig en heeft ons niet alleen geholpen om te begrijpen hoe alles in elkaar zit in Hygraph, maar ook bij het uitleggen aan ons opdrachtgever.
 
-## Figma ontwerp - Marwa
+## Figma ontwerp
 
 <img width="600" alt="Screenshot 2023-10-04 at 13 51 21" src="https://github.com/kosterm14/lose-your-head-the-client-case/assets/112861555/50e27629-5b3a-48e5-8eac-a823fa0e7694">
 
