@@ -9,3 +9,5 @@ Nadat alle code van vorig jaar was [geïmplementeerd in Svelte](https://github.c
 We hebben de huisstijl van Visual Thinking keurig gevolgd in onze CSS.
 
 <img width="600" alt="Screenshot 2023-11-02 at 00 24 14" src="https://github.com/Marwaxhello/lose-your-head-the-client-case/assets/112861555/a7ee4415-6eed-4017-8c70-0d79e950b12c">
+
+Nazneen had het YouTube-filmpje en de footer kunnen integreren, terwijl ik verantwoordelijk was voor het plaatsen van de YouTube-informatie op onze pagina en het uitvoeren van de rest van de styling. Het is ons beiden gelukt om de kennisclip-pagina te voltooien. Dit heb ik verwezen door mijn project opdrachten in issues te converten en sluiten als ze klaar zijn.
