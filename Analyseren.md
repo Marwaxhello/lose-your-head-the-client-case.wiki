@@ -56,7 +56,8 @@ Onderaan links kun je mijn issue in het projectboard vinden met het label "could
 #### Taken
 
 #### User story
-Nadat ik mijn taak wist begon ik de opdraht te analyseren. Onze user story was om een kennis clip te ontwerpen
+
+Nadat ik mijn taak begreep, begon ik de opdracht te analyseren. Onze User story was om een kennisclip te ontwerpen en een prototype te maken, omdat het nog niet bestaat. We moesten dus een geheel nieuwe pagina ontwerpen met kennisclips die gelinkt zijn via YouTube. Hier heb ik mijn eigen [ontwerp](https://github.com/Marwaxhello/lose-your-head-the-client-case/wiki/Ontwerpen#figma-ontwerp) gemaakt.
 
 Mijn taak was om samen met Nazneen een [kennisclip-pagina](https://lose-your-head-the-client-case-4x1u.vercel.app/kennisclips) te bouwen. Nazneen had het YouTube-filmpje en de footer kunnen integreren, terwijl ik verantwoordelijk was voor het plaatsen van de YouTube-informatie op onze pagina en het uitvoeren van de rest van de styling. Het is ons beiden gelukt om de kennisclip-pagina te voltooien. Dit heb ik verwezen door mijn project opdrachten in issues te converten en sluiten als ze klaar zijn.
 
