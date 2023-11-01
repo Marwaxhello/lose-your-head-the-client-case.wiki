@@ -1,6 +1,6 @@
 ## Kennisclips pagina
 
-Nazneen en ik kregen de taak om een kennisclip-pagina te maken voor de gebruikers van de Visual-Thinking website.
+Nazneen en ik kregen de taak om een kennisclip-pagina te maken voor de gebruikers van de Visual-Thinking website. Een pagina bouwen met daarin  Youtube videos (Kennisclips) over visual thinking.
 
 Nadat alle code van vorig jaar was [geïmplementeerd in Svelte](https://github.com/kosterm14/lose-your-head-the-client-case/wiki/3.-Bouwen#slug), heb ik in mijn eigen branch (Kennisclips) mijn pagina gebouwd. Hier kun je zien hoe mijn code eruitziet.
 
