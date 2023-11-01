@@ -11,3 +11,5 @@ We hebben de huisstijl van Visual Thinking keurig gevolgd in onze CSS.
 <img width="600" alt="Screenshot 2023-11-02 at 00 24 14" src="https://github.com/Marwaxhello/lose-your-head-the-client-case/assets/112861555/a7ee4415-6eed-4017-8c70-0d79e950b12c">
 
 Nazneen had het YouTube-filmpje en de footer kunnen integreren, terwijl ik verantwoordelijk was voor het plaatsen van de YouTube-informatie op onze pagina en het uitvoeren van de rest van de styling. Het is ons beiden gelukt om de kennisclip-pagina te voltooien. Dit heb ik verwezen door mijn project opdrachten in issues te converten en sluiten als ze klaar zijn.
+
+Wat me niet is gelukt, is om de website precies overeen te laten komen met mijn ontwerp in [Figma](https://github.com/kosterm14/lose-your-head-the-client-case/wiki/2.-Ontwerpen#figma-ontwerp---marwa). Ik heb veel tijd besteed aan het begrijpen van Hygraph en aan het maken van de zeshoekige vormen die op de pagina zouden moeten verschijnen. Uiteindelijk heb ik deze vormen verwijderd omdat ik het niet voor elkaar kreeg om ze correct te plaatsen. De rest van de styling bleef vrij eenvoudig, en dit is iets waar ik in de volgende sprint aan wil werken.
