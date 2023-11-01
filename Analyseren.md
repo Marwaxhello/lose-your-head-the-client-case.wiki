@@ -55,6 +55,9 @@ Onderaan links kun je mijn issue in het projectboard vinden met het label "could
 
 #### Taken
 
+#### User story
+Nadat ik mijn taak wist begon ik de opdraht te analyseren. Onze user story was om een kennis clip te ontwerpen
+
 Mijn taak was om samen met Nazneen een [kennisclip-pagina](https://lose-your-head-the-client-case-4x1u.vercel.app/kennisclips) te bouwen. Nazneen had het YouTube-filmpje en de footer kunnen integreren, terwijl ik verantwoordelijk was voor het plaatsen van de YouTube-informatie op onze pagina en het uitvoeren van de rest van de styling. Het is ons beiden gelukt om de kennisclip-pagina te voltooien. Dit heb ik verwezen door mijn project opdrachten in issues te converten en sluiten als ze klaar zijn.
 
 ##### Helemaal onderaan kun je mijn afgesloten issue vinden.
@@ -64,6 +67,7 @@ Mijn taak was om samen met Nazneen een [kennisclip-pagina](https://lose-your-hea
 ##### Aangemaakte issue voor de volgende sprint
 
 <img width="500" alt="Screenshot 2023-10-19 at 10 07 01" src="https://github.com/Marwaxhello/lose-your-head-the-client-case/assets/112861555/23cb7812-1691-4f6c-a146-613a9d9e8c43">
+
 
 <br> 
 
